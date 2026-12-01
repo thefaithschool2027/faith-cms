@@ -64,7 +64,11 @@ console.log(`   Verified ${sqlFiles.length} migration file(s): ${sqlFiles.join('
 console.log('4. Refreshing built-in admin asset manifest...');
 require('./manifest');
 
-console.log('5. Verifying Express app module loads cleanly...');
+console.log('5. Verifying Express app and @vercel/blob private storage support...');
+const blobSdk = require('@vercel/blob');
+if (typeof blobSdk.put !== 'function' || typeof blobSdk.get !== 'function' || typeof blobSdk.del !== 'function') {
+  throw new Error('@vercel/blob must support put(), get(), and del() for private blob storage.');
+}
 const app = require('../src/app');
 if (typeof app !== 'function') throw new Error('src/app.js did not export an Express application.');
 

@@ -1,6 +1,7 @@
 /* The Faith School CMS — Express application (runs on Vercel and locally)
    Developed by Syed Muhammad Tayyab */
 const path = require('path');
+const { Readable } = require('stream');
 const express = require('express');
 const cookieParser = require('cookie-parser');
 const bcrypt = require('bcryptjs');
@@ -40,6 +41,32 @@ const parseId = v => { const n = Number.parseInt(v, 10); return Number.isInteger
 app.get('/api/health', wrap(async (req, res) => {
   await db.getDb();
   res.json({ ok: true, database: db.dbMode(), blob: !!process.env.BLOB_READ_WRITE_TOKEN });
+}));
+
+// Private Vercel Blob image proxy (streams blobs stored with access: 'private')
+app.get('/api/media/*', wrap(async (req, res) => {
+  const pathname = String(req.params[0] || '');
+  if (!storage.isSafeBlobPathname(pathname)) return res.status(404).end();
+  const result = await storage.getPrivateImage(pathname, req.get('if-none-match'));
+  if (!result) return res.status(404).end();
+  if (result.blob && result.blob.etag) res.set('ETag', result.blob.etag);
+  res.set('Cache-Control', 'public, max-age=31536000, s-maxage=31536000, immutable');
+  res.set('X-Content-Type-Options', 'nosniff');
+  if (result.statusCode === 304) return res.status(304).end();
+  if (result.blob && result.blob.contentType) res.type(result.blob.contentType);
+  if (result.blob && result.blob.contentType === 'image/svg+xml') {
+    res.set('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'");
+  }
+  if (result.blob && Number.isFinite(result.blob.size)) {
+    res.set('Content-Length', String(result.blob.size));
+  }
+  const nodeStream = Readable.fromWeb(result.stream);
+  nodeStream.on('error', err => {
+    console.error('Blob stream error:', err.message);
+    if (!res.headersSent) res.status(502).end();
+    else res.destroy(err);
+  });
+  nodeStream.pipe(res);
 }));
 
 // Admission & contact form submissions

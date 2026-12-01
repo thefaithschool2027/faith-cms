@@ -13,14 +13,14 @@ Ensure the following tools and accounts are ready before deploying:
 - **Git** and a **GitHub** account
 - **Neon** account ([neon.tech](https://neon.tech)) or Vercel Storage Neon integration
 - **Vercel** account ([vercel.com](https://vercel.com))
-- **Vercel Blob** (Public store) for persistent image uploads in production
+- **Vercel Blob** (Private store) for persistent image uploads in production
 
 ### Project Dependencies
 
 Core runtime dependencies in `package.json`:
 - `express` (`^4.21.2`) — HTTP server & API routing (`api/index.js`, `src/app.js`)
 - `pg` (`^8.13.1`) — PostgreSQL client used for Neon pooled & direct connections (`src/db.js`)
-- `@vercel/blob` (`^0.27.0`) — Persistent cloud storage for uploaded images (`src/storage.js`)
+- `@vercel/blob` (`^2.9.0`) — Persistent private cloud storage for uploaded images (`src/storage.js`)
 - `bcryptjs` (`^2.4.3`) & `jose` (`^5.9.6`) — Password hashing & signed `httpOnly` JWT cookies (`src/auth.js`)
 - `cookie-parser` (`^1.4.7`) — Cookie parsing middleware
 - `@electric-sql/pglite` (`^0.2.15`, optional) — Local embedded PostgreSQL in `./.data/pg` for zero-setup local development
@@ -193,8 +193,9 @@ git push -u origin main
 ### 6.2 Connect Storage (Optional if using external Neon)
 
 - **Vercel Blob (Required for Admin Image Uploads):**
-  - Open your Vercel Project → **Storage** → **Create Database / Store** → **Blob** → choose a **Public** store → connect it to the project.
+  - Open your Vercel Project → **Storage** → **Create Database / Store** → **Blob** → choose a **Private** store → connect it to the project.
   - This automatically sets `BLOB_READ_WRITE_TOKEN` for Production/Preview.
+  - Uploaded images are stored with `access: 'private'` and streamed securely through the Express route `GET /api/media/*` (`src/storage.js`, `src/app.js`) so `BLOB_READ_WRITE_TOKEN` is never exposed to clients.
 
 ### 6.3 Configure Environment Variables
 
@@ -286,7 +287,7 @@ BASE=https://your-production-domain.com ADMIN_EMAIL=admin@thefaithschool.com ADM
 
 ### 4. Image Upload Error: "Image uploads need Vercel Blob" or `413` Payload Error
 - **Cause:** `BLOB_READ_WRITE_TOKEN` is missing on Vercel, or an uncompressed file exceeded Vercel's 4.5 MB serverless body limit.
-- **Fix:** Connect a **Public** Vercel Blob store in **Vercel → Storage → Blob**, redeploy, and keep uploads under 3 MB (browser compression automatically shrinks JPEG/PNG/WebP images before upload).
+- **Fix:** Connect a **Private** Vercel Blob store in **Vercel → Storage → Blob**, redeploy, and keep uploads under 3 MB (browser compression automatically shrinks JPEG/PNG/WebP images before upload).
 
 ### 5. Logged Out Unexpectedly Between Requests on Vercel
 - **Cause:** `JWT_SECRET` is unset or changed between deployments.

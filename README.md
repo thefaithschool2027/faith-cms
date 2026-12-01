@@ -66,7 +66,7 @@ npm run seed:reset -- home   # reset just one section
 1. **Push this folder to GitHub** (the `.gitignore` already leaves out `node_modules`, `.data` and `.env`).
 2. **Import the repo** at [vercel.com/new](https://vercel.com/new). Framework preset: **Other**. Leave the build command empty; `vercel.json` already sets everything up.
 3. **Add a database:** Project → **Storage** → **Create** → **Neon (Postgres)** → connect it to the project. This adds `DATABASE_URL` automatically. Tables and the original content are created on the first request.
-4. **Add image storage:** Project → **Storage** → **Create** → **Blob** → choose a **Public** store → connect it. This adds `BLOB_READ_WRITE_TOKEN`.
+4. **Add image storage:** Project → **Storage** → **Create** → **Blob** → choose a **Private** store → connect it. This adds `BLOB_READ_WRITE_TOKEN`. Uploaded photos are stored privately and streamed via `/api/media/*`.
 5. **Add environment variables** (Project → Settings → Environment Variables):
 
    | Name | Value |
