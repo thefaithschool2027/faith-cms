@@ -1,0 +1,1690 @@
+{
+ "settings": {
+  "schoolName": "The Faith School",
+  "wordTop": "FAITH",
+  "wordBottom": "SCHOOL",
+  "tagline": "Excellence with Peace of Mind and Soul",
+  "urdu": "ناظرہ • حفظ القرآن • انگلش میڈیم",
+  "motto": "Be a Leader",
+  "metaDescription": "The Faith School — Nazra, Hifz-ul-Quran and English Medium. Play Group to Year 10 at our branches across Islamabad, Rawalpindi and Attock.",
+  "phones": [
+   "0344-5842886",
+   "0318-5211450"
+  ],
+  "website": "http://thefaithschool.com/",
+  "websiteLabel": "thefaithschool.com",
+  "facebook": "https://www.facebook.com/faithschoolattock",
+  "instagram": "",
+  "youtube": "",
+  "whatsapp": "",
+  "logo": "/assets/img/logo.webp",
+  "splashEnabled": true,
+  "splashImage": "",
+  "credit": "Developed by Syed Muhammad Tayyab",
+  "footerAbout": "Modern education in an Islamic perspective — from Play Group to Year 10.",
+  "footerContacts": [
+   {
+    "title": "Head Office · R&D Centre",
+    "text": "KRL Road Campus, Chattri Chowk, Rawalpindi",
+    "phones": [
+     "0344-5842886",
+     "0318-5211450"
+    ]
+   },
+   {
+    "title": "Attock City Campus",
+    "text": "People Colony, Opp. Ladies Park",
+    "phones": [
+     "0313-7005577"
+    ]
+   }
+  ],
+  "announcementEnabled": false,
+  "announcementText": "Admissions open for the new session — apply today!",
+  "announcementLink": "/admissions",
+  "ctaEyebrow": "Admissions open",
+  "ctaTitle": "Give your child excellence with peace of mind and soul.",
+  "ctaText": "Play Group to Year 10 at our branches across Islamabad, Rawalpindi and Attock.",
+  "admissionsOpen": true,
+  "creditUrl": "https://syed-m-tayyab-portfolio.netlify.app/",
+  "showAdminButton": true,
+  "ogImage": "/assets/img/og.jpg",
+  "prospectusEnabled": true,
+  "prospectusAutoOpen": true,
+  "prospectusTitle": "Prospectus 2026",
+  "prospectusText": "Everything about The Faith School in one place — vision, curriculum, campus facilities, admissions, fees and uniform.",
+  "prospectusPdf": "/prospectus/The-Faith-School-Prospectus-2026.pdf",
+  "prospectusPages": 19,
+  "prospectusFolder": "/prospectus",
+  "prospectusVersion": "2026"
+ },
+ "home": {
+  "heroTitleStart": "Excellence with",
+  "heroHighlight": "Peace of Mind",
+  "heroTitleEnd": "and Soul",
+  "heroLead": "Modern education in an Islamic perspective — from Play Group to Year 10, at our branches across Islamabad, Rawalpindi and Attock.",
+  "heroImages": [
+   "/assets/img/p/boy-writing.webp",
+   "/assets/img/p/girl-reading.webp"
+  ],
+  "heroBadgeTitle": "Admission Open",
+  "heroBadgeText": "Play Group to Year 10",
+  "stats": [
+   {
+    "value": "PG–10",
+    "label": "Play Group to Year 10"
+   },
+   {
+    "value": "Nazra",
+    "label": "Compulsory for every student"
+   },
+   {
+    "value": "300",
+    "label": "Character Concepts"
+   },
+   {
+    "value": "5",
+    "label": "School Houses"
+   },
+   {
+    "value": "3×",
+    "label": "Free Medical Check-ups / Year"
+   }
+  ],
+  "strip": [
+   "NAZRA",
+   "HIFZ-UL-QURAN",
+   "ENGLISH MEDIUM",
+   "EXCELLENCE WITH PEACE OF MIND AND SOUL",
+   "PLAY GROUP TO YEAR 10",
+   "BE A LEADER"
+  ],
+  "featuresTitle": "Start your journey With us",
+  "featuresText": "Modern education in an Islamic perspective — what makes a Faith School education different.",
+  "features": [
+   {
+    "icon": "/assets/img/icon5.webp",
+    "title": "International Primary Curriculum",
+    "text": "Thematic, child-centred, inquiry-based learning from the Early Years through Primary."
+   },
+   {
+    "icon": "/assets/img/icon1.webp",
+    "title": "Complete Child Grooming",
+    "text": "CCGP: calligraphy, Oxford & Cambridge readers, debates, houses, etiquette and more."
+   },
+   {
+    "icon": "/assets/img/icon3.webp",
+    "title": "300 Concepts",
+    "text": "Concepts beyond the course that build academic, physical, ethical and social behaviour."
+   },
+   {
+    "icon": "/assets/img/icon8.webp",
+    "title": "Nazra · Hifz · English Medium",
+    "text": "Nazra is compulsory for every student; Hifz-ul-Quran is offered as an option."
+   }
+  ],
+  "aboutTitle": "Building High Moral Character & Responsible Citizens",
+  "aboutParagraphs": [
+   "Our faculty works to develop high moral character and responsible citizenship in every student. Students take an active part in sports, drama and many societies that build confidence and character — grooming our youth is a team effort.",
+   "Our programme of studies is sequential, from Play Group (age 3+) to Secondary (ages 14–16), led by an experienced, well-trained faculty with strong administrative support."
+  ],
+  "aboutPoints": [
+   "International Primary Curriculum (IPC)",
+   "Complete Child Grooming Programme (CCGP)",
+   "Nazra compulsory · Hifz-ul-Quran optional · English medium"
+  ],
+  "aboutImage": "/assets/img/ev/indep-group.webp",
+  "aboutBadgeTitle": "Age 3 to 16",
+  "aboutBadgeText": "Play Group to Secondary",
+  "academicsTitle": "From Play Group to Secondary.",
+  "uniformTitle": "School Uniform Collection",
+  "uniformText": "Drag, scroll or use the arrows. Add items to your checklist.",
+  "campusesTitle": "Some of Our Branches",
+  "partnershipTitle": "Working Together for Every Child",
+  "partnershipText": "Parents stay closely involved in their child's education. Monthly parent–teacher meetings let parents ask questions about progress, and weekly observation by the Principal and Coordinator tracks each student's reading, writing and spoken level.",
+  "partnershipPoints": [
+   "Monthly parent–teacher meetings",
+   "Weekly reading, writing & speaking assessment",
+   "Regional career counselling unit"
+  ],
+  "partnershipImage": "/assets/img/ev/art-2.webp",
+  "momentsTitle": "Life at The Faith School",
+  "momentsImages": [
+   "/assets/img/ev/grad-1.webp",
+   "/assets/img/ev/indep-group.webp",
+   "/assets/img/ev/green-1.webp",
+   "/assets/img/ev/chef-1.webp",
+   "/assets/img/ev/read-1.webp",
+   "/assets/img/ev/show-2.webp",
+   "/assets/img/ev/bts-1.webp",
+   "/assets/img/ev/indep-girl.webp",
+   "/assets/img/ev/art-2.webp",
+   "/assets/img/ev/mother-2.webp",
+   "/assets/img/ev/speech-1.webp",
+   "/assets/img/ev/grad-banner.webp",
+   "/assets/img/ev/green-tree.webp",
+   "/assets/img/ev/indep-boys.webp",
+   "/assets/img/ev/quran-comp.webp",
+   "/assets/img/ev/sports-medals.webp",
+   "/assets/img/ev/monitors.webp",
+   "/assets/img/ev/science-1.webp",
+   "/assets/img/ev/zoo-trip.webp"
+  ],
+  "lifeCards": [
+   {
+    "image": "/assets/img/ev/grad-1.webp",
+    "title": "Graduation Day",
+    "text": "Our Prep graduates celebrate a sweet ending and a new beginning."
+   },
+   {
+    "image": "/assets/img/ev/chef-1.webp",
+    "title": "Young Chef",
+    "text": "Super speller, young chef, essay, art, Talawat & Naat and speech competitions."
+   },
+   {
+    "image": "/assets/img/ev/read-2.webp",
+    "title": "Magic of Reading",
+    "text": "Class libraries, Oxford readers, reading week and multimedia learning."
+   }
+  ]
+ },
+ "about": {
+  "bannerText": "Modern Education in Islamic Perspective.",
+  "vision": "Success in this life and the life hereafter.",
+  "mission": "To provide students with comprehensive educational opportunities, compatible with international standards, in an Islamic perspective — and to build a vibrant knowledge arena for our students and the community.",
+  "quranTitle": "Nazra · Hifz · English Medium",
+  "quranText": "Nazra is compulsory for every student. Hifz-ul-Quran is offered as an optional programme, alongside an English-medium curriculum.",
+  "valuesTitle": "Our Core Values",
+  "valuesIntro": "Six values that shape every lesson, activity and relationship at The Faith School.",
+  "values": [
+   {
+    "name": "Creativity",
+    "color": "#ffc21a",
+    "text": "We nurture imagination through art, craft, poetry, drama and hands-on projects."
+   },
+   {
+    "name": "Passionate",
+    "color": "#e2403c",
+    "text": "We love learning and bring energy and commitment to every lesson and activity."
+   },
+   {
+    "name": "Objectivity",
+    "color": "#f39200",
+    "text": "We think clearly, weigh evidence and judge fairly before we decide."
+   },
+   {
+    "name": "Pursuing Excellence",
+    "color": "#d6247a",
+    "text": "We aim for our very best in studies, character and conduct, every day."
+   },
+   {
+    "name": "Leadership",
+    "color": "#3fa34d",
+    "text": "Be a Leader — every child is given chances to lead, speak and serve."
+   },
+   {
+    "name": "Respectful",
+    "color": "#3c8fb5",
+    "text": "We respect our parents, teachers, classmates and the community around us."
+   }
+  ],
+  "leaders": [
+   {
+    "photo": "/assets/img/p/ceo.webp",
+    "name": "Mr. Raja Umer Farooq",
+    "role": "Chief Executive Officer, The Faith School",
+    "quote": "Education is revenge against poverty, illiteracy, slavery and disease."
+   },
+   {
+    "photo": "/assets/img/p/md.webp",
+    "name": "Mr. Nadeem Anjum Abbassi",
+    "role": "MD Research & Development, The Faith School System",
+    "quote": "Education is power; by this you win all challenges in the world."
+   }
+  ],
+  "socialTitle": "Responsible, Thoughtful Citizens",
+  "socialParagraphs": [
+   "School shares responsibility with parents and the community for teaching children to be responsible and thoughtful — towards their local and national responsibilities and the wider world.",
+   "Through the International Primary Curriculum, building personal qualities is an integral part of learning. The IPC encourages inquiry, team spirit and cooperation, and develops reflective, confident learners with a global outlook. We teach students to think before they act, and that their deeds, good and bad, are the result of their own free will."
+  ],
+  "partnershipTitle": "Working Together for Every Child",
+  "partnershipParagraphs": [
+   "Active communication between parents and teachers is at the heart of The Faith School. Our policies keep parents in touch with their child's education and activities.",
+   "Parent–teacher meetings are given paramount importance: they let parents ask about progress and help address gaps, so students grow in their studies and in physical, mental and character development."
+  ],
+  "partnershipImages": [
+   "/assets/img/p/ptm1.webp",
+   "/assets/img/p/ptm2.webp",
+   "/assets/img/ev/grad-welcome.webp"
+  ],
+  "leadersEyebrow": "Advisory Board",
+  "leadersTitle": "Our Advisory Board",
+  "leadersIntro": "Guiding The Faith School System with vision, experience and a commitment to education."
+ },
+ "academics": {
+  "bannerText": "A sequential programme from Play Group (age 3+) to Secondary (ages 14–16).",
+  "tiles": [
+   {
+    "title": "PG / Nursery / Prep",
+    "icon": "/assets/img/icon4.webp"
+   },
+   {
+    "title": "Primary · Years 1–5",
+    "icon": "/assets/img/icon5.webp"
+   },
+   {
+    "title": "Lower Secondary · 6–8",
+    "icon": "/assets/img/icon7.webp"
+   },
+   {
+    "title": "Secondary · 9–10",
+    "icon": "/assets/img/icon3.webp"
+   },
+   {
+    "title": "Hifz-ul-Quran",
+    "icon": "/assets/img/icon2.webp"
+   },
+   {
+    "title": "Nazra (compulsory)",
+    "icon": "/assets/img/icon6.webp"
+   },
+   {
+    "title": "Oxford Readers",
+    "icon": "/assets/img/icon1.webp"
+   },
+   {
+    "title": "Career Counselling",
+    "icon": "/assets/img/icon8.webp"
+   }
+  ],
+  "stages": [
+   {
+    "name": "Early Years",
+    "age": "Age 3+",
+    "years": [
+     "PG",
+     "Nursery",
+     "Prep"
+    ],
+    "image": "/assets/img/ev/bts-1.webp",
+    "paragraphs": [
+     "Our Early Years programme rests on three principles: early education should build skills and attitudes for life; children need a holistic experience without artificial boundaries between areas of development; and play is an essential part of learning.",
+     "Learning moves through four stages:"
+    ],
+    "steps": [
+     {
+      "title": "Independence",
+      "text": "personal goals and relationships with other children."
+     },
+     {
+      "title": "Developing communication",
+      "text": "speaking, listening, reading, writing, early number work and expressive art."
+     },
+     {
+      "title": "Exploring",
+      "text": "building inquiry skills."
+     },
+     {
+      "title": "Healthy living",
+      "text": "looking after themselves and others."
+     }
+    ]
+   },
+   {
+    "name": "Primary",
+    "age": "Years 1–5",
+    "years": [
+     "Year 1",
+     "Year 2",
+     "Year 3",
+     "Year 4",
+     "Year 5"
+    ],
+    "image": "/assets/img/ev/read-2.webp",
+    "paragraphs": [
+     "Primary education runs from Year 1 to 5, structured around internationally acclaimed programmes. Concepts and themes are revisited at a higher level each time, so children build on what they know to understand more complex ideas.",
+     "Assessment is cumulative and authentic: oral and written class work, homework, and habits such as completing work, corrections, participation and classroom behaviour."
+    ],
+    "steps": []
+   },
+   {
+    "name": "Lower Secondary",
+    "age": "Years 6–8",
+    "years": [
+     "Year 6",
+     "Year 7",
+     "Year 8"
+    ],
+    "image": "/assets/img/ev/class-boys.webp",
+    "paragraphs": [
+     "Years 6, 7 and 8 prepare students for Secondary. The curriculum marks the start of subject specialisation — social studies, for example, divides into geography and history.",
+     "Assessment is cumulative and authentic, valuing written work alongside oral work, participation, work habits and classroom conduct."
+    ],
+    "steps": []
+   },
+   {
+    "name": "Secondary",
+    "age": "Years 9–10",
+    "years": [
+     "Year 9",
+     "Year 10"
+    ],
+    "image": "/assets/img/p/secondary-boat.webp",
+    "paragraphs": [
+     "Secondary programmes are board-based and broad, yet tailored to each student. The environment is purposeful, stimulating and challenging, building self-confidence and attitudes for lifelong learning.",
+     "Faculty are available for homework help and tutorials, and guide students in societies and in school, inter-school, national and international competitions in art and design, physics, software, designing and sports."
+    ],
+    "steps": []
+   }
+  ],
+  "ipcTitle": "International Primary Curriculum",
+  "ipcParagraphs": [
+   "The Faith School is systematically introducing the International Primary Curriculum, from the Early Years through the Primary Years. Children are encouraged to think for themselves and decide what they want to find out about each unit.",
+   "We promote independent and collaborative inquiry-based learning. Each thematic unit is child-centred and relevant, connecting different subject areas — giving students ownership of their learning. The IPC helps teachers raise children as 21st-century citizens."
+  ],
+  "ipcImage": "/assets/img/p/boy-garden.webp",
+  "ccgpTitle": "Complete Child Grooming Programme",
+  "ccgpText": "Applied and monitored by The Faith School faculty administration.",
+  "ccgp": [
+   "Calligraphic pages",
+   "Oxford & Cambridge readers",
+   "Concepts & activities",
+   "Poster painting",
+   "Arts & crafts",
+   "Urdu & English debates",
+   "House programme",
+   "Etiquette",
+   "Assembly presentation",
+   "Health & care programme",
+   "Essay writing",
+   "Storytelling & poem singing"
+  ],
+  "programs": [
+   {
+    "icon": "/assets/img/icon3.webp",
+    "title": "300 Concepts",
+    "text": "300 concepts beyond the course improve academic, physical, ethical and social behaviour. Teachers create activities around each concept."
+   },
+   {
+    "icon": "/assets/img/icon1.webp",
+    "title": "Oxford Readers",
+    "text": "Readers designed for each class inform and groom students, build awareness of the importance of knowledge, and link to the relevant academics."
+   },
+   {
+    "icon": "/assets/img/icon4.webp",
+    "title": "Handwriting Guide",
+    "text": "Calligraphic pages teach sky, grass and root letters, with dotted lines that help children form ascending and descending letters correctly."
+   },
+   {
+    "icon": "/assets/img/icon7.webp",
+    "title": "Weekly Observation",
+    "text": "The Principal and Coordinator assess each student's reading, writing and spoken level on a set proforma, discussed in the monthly PTM."
+   },
+   {
+    "icon": "/assets/img/icon8.webp",
+    "title": "Career Counselling",
+    "text": "Our regional career counselling unit helps students choose colleges and universities, complete applications and write college essays."
+   },
+   {
+    "icon": "/assets/img/icon2.webp",
+    "title": "Hifz-ul-Quran & Nazra",
+    "text": "Nazra is compulsory for all students. Hifz is optional, with dedicated Hifz uniforms for boys and girls."
+   }
+  ]
+ },
+ "campuses": {
+  "title": "Some of Our Branches",
+  "bannerText": "Some of our branches across Islamabad, Rawalpindi and Attock — one curriculum, one standard.",
+  "intro": "Every campus follows the same curriculum, grooming programme and assessment system.",
+  "note": "More branches are being added. Please contact the school office for directions to your nearest campus.",
+  "classes": "Play Group – Year 10",
+  "medium": "English · Nazra · Hifz",
+  "programmes": [
+   "Early Years (PG, Nursery, Prep)",
+   "Primary 1–5",
+   "Lower Secondary 6–8",
+   "Secondary 9–10",
+   "Nazra",
+   "Hifz-ul-Quran (optional)"
+  ],
+  "everyCampus": [
+   "IPC",
+   "CCGP",
+   "300 Concepts",
+   "Monthly PTM",
+   "Free medical check-ups",
+   "Uniform & readers"
+  ],
+  "items": [
+   {
+    "id": "ghouri-town",
+    "name": "Ghouri Town Campus",
+    "short": "Ghouri Town",
+    "region": "Islamabad",
+    "address": "Street #10, Phase 4-A, Main Kalma Chowk, Ghouri Town, Islamabad",
+    "phones": [],
+    "showHelpline": false,
+    "tag": "Islamabad",
+    "image": "/assets/img/ev/speech-1.webp",
+    "imagePosition": "",
+    "blurb": "Our Ghouri Town campus brings the complete Faith School programme — Nazra, Hifz-ul-Quran and English medium — to families across Ghouri Town.",
+    "facebook": "",
+    "visible": true
+   },
+   {
+    "id": "krl-road",
+    "name": "KRL Road Campus",
+    "short": "KRL Road",
+    "region": "Rawalpindi",
+    "address": "Chattri Chowk, KRL Road, Rawalpindi",
+    "phones": [],
+    "showHelpline": false,
+    "tag": "Rawalpindi",
+    "image": "/assets/img/ev/grad-1.webp",
+    "imagePosition": "",
+    "blurb": "Home of our Research & Development Centre, where curriculum, teacher training and the 300 Concepts programme are developed for all branches.",
+    "facebook": "https://www.facebook.com/100063895036939",
+    "visible": true
+   },
+   {
+    "id": "model-town",
+    "name": "Model Town Campus",
+    "short": "Model Town",
+    "region": "Islamabad",
+    "address": "Model Town, Islamabad",
+    "phones": [],
+    "showHelpline": true,
+    "tag": "Islamabad",
+    "image": "/assets/img/ev/indep-group.webp",
+    "imagePosition": "",
+    "blurb": "Serving families of Model Town with the complete Faith School programme — Nazra, Hifz-ul-Quran and English medium from Play Group.",
+    "facebook": "https://www.facebook.com/faithschoolmodeltown",
+    "visible": true
+   },
+   {
+    "id": "frash-town",
+    "name": "Frash Town Campus",
+    "short": "Frash Town",
+    "region": "Islamabad",
+    "address": "Frash Town, Islamabad",
+    "phones": [],
+    "showHelpline": true,
+    "tag": "Islamabad",
+    "image": "/assets/img/ev/read-1.webp",
+    "imagePosition": "",
+    "blurb": "A friendly neighbourhood campus in Frash Town with the same curriculum, grooming programme and monthly parent meetings.",
+    "facebook": "https://www.facebook.com/fssftc",
+    "visible": true
+   },
+   {
+    "id": "jatta-hathial",
+    "name": "Jatta Hathial Campus",
+    "short": "Jatta Hathial",
+    "region": "",
+    "address": "Jatta Hathial",
+    "phones": [],
+    "showHelpline": true,
+    "tag": "Campus",
+    "image": "/assets/img/ev/class-group.webp",
+    "imagePosition": "",
+    "blurb": "Bringing modern education in an Islamic perspective to Jatta Hathial and surrounding villages.",
+    "facebook": "",
+    "visible": true
+   },
+   {
+    "id": "shahbagh",
+    "name": "Shahbagh Campus",
+    "short": "Shahbagh",
+    "region": "",
+    "address": "Shahbagh",
+    "phones": [],
+    "showHelpline": true,
+    "tag": "Campus",
+    "image": "/assets/img/ev/bts-1.webp",
+    "imagePosition": "",
+    "blurb": "A caring campus for Shahbagh families, with bright Early Years classrooms and the full Faith School programme.",
+    "facebook": "https://www.facebook.com/faithshahbagh",
+    "visible": true
+   },
+   {
+    "id": "haji-shah",
+    "name": "Haji Shah Campus",
+    "short": "Haji Shah",
+    "region": "Attock",
+    "address": "Haji Shah, Attock",
+    "phones": [],
+    "showHelpline": true,
+    "tag": "Attock",
+    "image": "/assets/img/p/boy-writing.webp",
+    "imagePosition": "50% 85%",
+    "blurb": "Our Haji Shah campus in Attock district offers Nazra, Hifz-ul-Quran and English medium education.",
+    "facebook": "https://www.facebook.com/100057493837444",
+    "visible": true
+   },
+   {
+    "id": "attock-city",
+    "name": "Attock City Campus",
+    "short": "Attock City",
+    "region": "Attock",
+    "address": "People Colony, Opp. Ladies Park, Attock",
+    "phones": [
+     "0313-7005577",
+     "0321-9835516"
+    ],
+    "showHelpline": false,
+    "tag": "Attock",
+    "image": "/assets/img/p/girl-reading.webp",
+    "imagePosition": "50% 85%",
+    "blurb": "Our Attock City campus in People Colony, opposite Ladies Park — admissions open, Let's Dream Big!",
+    "facebook": "https://www.facebook.com/faithschoolattock",
+    "visible": true
+   },
+   {
+    "id": "gulshanabad",
+    "name": "Gulshanabad Campus",
+    "short": "Gulshanabad",
+    "region": "",
+    "address": "Gulshanabad",
+    "phones": [],
+    "showHelpline": true,
+    "tag": "Campus",
+    "image": "/assets/img/ev/indep-boys.webp",
+    "imagePosition": "",
+    "blurb": "A growing Faith School campus for Gulshanabad families, with the same standard of teaching and care.",
+    "facebook": "",
+    "visible": true
+   }
+  ]
+ },
+ "events": {
+  "title": "Moments That Make Us Proud",
+  "intro": "Real photos from Faith School classrooms and celebrations. Tap any photo to view it larger.",
+  "items": [
+   {
+    "title": "Graduation Ceremony",
+    "tag": "Celebration",
+    "text": "Our Prep graduates in royal-blue gowns — a sweet ending to a new beginning.",
+    "images": [
+     "/assets/img/ev/grad-banner.webp",
+     "/assets/img/ev/grad-welcome.webp",
+     "/assets/img/ev/grad-1.webp",
+     "/assets/img/ev/grad-2.webp",
+     "/assets/img/ev/grad-3.webp",
+     "/assets/img/ev/grad-4.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Annual Quranic Competition",
+    "tag": "Quran",
+    "text": "Our Hifz and Nazra students recite before teachers, scholars and parents at the annual Quranic competition — celebrating beautiful tilawat, correct tajweed and the love of the Holy Quran.",
+    "images": [
+     "/assets/img/ev/quran-comp.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Sports Day 2025",
+    "tag": "Sports",
+    "text": "A morning of races, games and cheering. Every child takes part, and our young athletes proudly receive their medals in front of families.",
+    "images": [
+     "/assets/img/ev/sports-medals.webp",
+     "/assets/img/ev/sports-day.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Independence Day",
+    "tag": "14 August",
+    "text": "Students in green and white celebrate Pakistan with tableaux, speeches and national songs.",
+    "images": [
+     "/assets/img/ev/indep-group.webp",
+     "/assets/img/ev/indep-boys.webp",
+     "/assets/img/ev/indep-girl.webp",
+     "/assets/img/ev/indep-boy.webp",
+     "/assets/img/ev/indep-stage.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Green Day",
+    "tag": "Environment",
+    "text": "Learning to love nature: green dress-up, tree painting with fingerprints and plant care.",
+    "images": [
+     "/assets/img/ev/green-1.webp",
+     "/assets/img/ev/green-tree.webp",
+     "/assets/img/ev/green-2.webp",
+     "/assets/img/ev/green-tree2.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Young Chef: Sandwich Making",
+    "tag": "Cooking House",
+    "text": "Little chefs plan, prepare and present their own healthy sandwiches.",
+    "images": [
+     "/assets/img/ev/chef-1.webp",
+     "/assets/img/ev/chef-2.webp",
+     "/assets/img/ev/chef-3.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Show & Tell",
+    "tag": "Confidence",
+    "text": "Children bring a favourite toy and speak about it in front of their class.",
+    "images": [
+     "/assets/img/ev/show-1.webp",
+     "/assets/img/ev/show-2.webp",
+     "/assets/img/ev/show-3.webp",
+     "/assets/img/ev/show-toys.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Discover the Magic of Reading",
+    "tag": "Reading Week",
+    "text": "Readers today, leaders tomorrow — reading corners, Oxford readers and certificates.",
+    "images": [
+     "/assets/img/ev/read-1.webp",
+     "/assets/img/ev/read-2.webp",
+     "/assets/img/ev/read-3.webp",
+     "/assets/img/ev/read-4.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Mother's Day",
+    "tag": "Family",
+    "text": "Handmade cards and heartfelt words for the most important teachers in our lives.",
+    "images": [
+     "/assets/img/ev/mother-1.webp",
+     "/assets/img/ev/mother-2.webp",
+     "/assets/img/ev/mother-3.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Back to School & Art",
+    "tag": "New Session",
+    "text": "A colourful welcome back with ABC, 123, painting and craft activities.",
+    "images": [
+     "/assets/img/ev/bts-1.webp",
+     "/assets/img/ev/bts-2.webp",
+     "/assets/img/ev/art-1.webp",
+     "/assets/img/ev/bts-3.webp",
+     "/assets/img/ev/art-3.webp",
+     "/assets/img/ev/art-4.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Speeches & Assemblies",
+    "tag": "Public Speaking",
+    "text": "Students take the podium to speak with confidence in English and Urdu.",
+    "images": [
+     "/assets/img/ev/speech-1.webp",
+     "/assets/img/ev/assembly.webp",
+     "/assets/img/ev/speech-2.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Science Exhibition",
+    "tag": "STEM",
+    "text": "Students build working models — from ecosystems to the plant cell — and explain them to visitors, learning science by making and presenting it.",
+    "images": [
+     "/assets/img/ev/science-1.webp",
+     "/assets/img/ev/science-2.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Iqbal Day",
+    "tag": "National Day",
+    "text": "Students honour Allama Muhammad Iqbal with speeches, poems and displays about the poet of the East and his dream of Pakistan.",
+    "images": [
+     "/assets/img/ev/iqbal-day.webp"
+    ],
+    "visible": true
+   },
+   {
+    "title": "Educational Trip: Jungle World & Zoo",
+    "tag": "Field Trip",
+    "text": "Learning beyond the classroom — students explore animals and nature on a supervised trip to Jungle World & Zoo.",
+    "images": [
+     "/assets/img/ev/zoo-trip.webp"
+    ],
+    "visible": true
+   }
+  ]
+ },
+ "studentLife": {
+  "bannerText": "Sports, houses, competitions, creativity and care.",
+  "facilitiesTitle": "A Friendly, Safe Environment",
+  "facilitiesText": "An environment that builds the temperament to welcome knowledge positively.",
+  "facilities": [
+   {
+    "icon": "/assets/img/icon3.webp",
+    "title": "Climate-controlled classrooms",
+    "text": "Air-conditioned and heated classrooms for a comfortable learning environment."
+   },
+   {
+    "icon": "/assets/img/icon7.webp",
+    "title": "Power backup",
+    "text": "Generator backup so learning never stops."
+   },
+   {
+    "icon": "/assets/img/icon6.webp",
+    "title": "Free medical check-ups",
+    "text": "Three check-ups for every student each academic year."
+   },
+   {
+    "icon": "/assets/img/icon9.webp",
+    "title": "Sports & fitness",
+    "text": "Physical education, martial arts and team sports."
+   },
+   {
+    "icon": "/assets/img/icon2.webp",
+    "title": "Clean drinking water",
+    "text": "Filtered water for students and staff."
+   },
+   {
+    "icon": "/assets/img/icon4.webp",
+    "title": "Secure campus",
+    "text": "A safe, protected campus with controlled access."
+   }
+  ],
+  "sportsTitle": "Healthy Body, Healthy Brain",
+  "sportsText": "Sport plays a pivotal role in a student's life. Physical education and school sports build a healthy, active lifestyle, fitness and self-confidence. Through competitive and challenging activities students learn to strive for success — and individual and group sports contribute to better results in studies too.",
+  "sportsImage": "/assets/img/p/sports-karate.webp",
+  "housesTitle": "Houses & Societies",
+  "housesText": "Houses and societies build students' confidence, show their talent and develop friendly relations through varied activities, for all classes from Prep to Secondary.",
+  "houses": [
+   "Art & Craft House",
+   "Cooking House",
+   "Green House",
+   "Literacy House",
+   "Health & Care House"
+  ],
+  "housesImage": "/assets/img/ev/chef-3.webp",
+  "competitionsTitle": "Various Competitions",
+  "competitionsText": "Inter-section competitions for all classes: super speller, young chef, essay writing, art & craft, drawing & painting, Talawat & Naat, cleanliness, and Urdu & English speech. Three finalists from each class challenge other teams.",
+  "competitionsImages": [
+   "/assets/img/ev/quran-comp.webp",
+   "/assets/img/ev/science-1.webp",
+   "/assets/img/ev/iqbal-day.webp"
+  ],
+  "creativeTitle": "Room to Explore & Express",
+  "creativeParagraphs": [
+   "Fine arts, poetry and literary programmes help students develop vision and creativity, working with charcoal, oil paints, acrylics, canvas and clay, and entering national and international competitions.",
+   "Through our poem CD programme, Primary and Early Years students learn to sing simple poems, recognise sound patterns and match movements to sound. Students perform plays, skits, parodies and poetry in English and Urdu."
+  ],
+  "leadershipTitle": "Student Council & Debating",
+  "leadershipParagraphs": [
+   "Our student council includes class monitors in Primary, prefects in Years 6–8 and proctors in Secondary, selected as role models. Societies are led by student presidents, vice-presidents, treasurers, secretaries and editors.",
+   "Debating competitions run in English and Urdu from Primary to Lower Secondary, and our Debating Society debates current national and international issues."
+  ],
+  "leadershipImages": [
+   "/assets/img/ev/monitors.webp",
+   "/assets/img/ev/assembly.webp",
+   "/assets/img/ev/speech-2.webp"
+  ],
+  "libraryTitle": "Readers Today, Leaders Tomorrow",
+  "libraryParagraphs": [
+   "Our library programme builds a lifelong love of reading through up-to-date, high-interest books and periodicals. Storytelling, reading, speaking and listening activities develop critical and creative thinking, and Primary classrooms have their own class libraries.",
+   "We make students, teachers and administrators proficient in information technology with PCs, tablets, multimedia and LCDs — following IPC standards."
+  ],
+  "libraryImages": [
+   "/assets/img/p/front-office.webp",
+   "/assets/img/p/lib1.webp",
+   "/assets/img/p/lib2.webp"
+  ],
+  "summerTitle": "Learning Through the Holidays",
+  "summerText": "In summer vacation, students come to school twice a month to review their work with teachers, who check summer work and readers. Students who complete all visits earn a certificate.",
+  "medicalTitle": "Free Medical Check-ups",
+  "medicalText": "Healthy body, healthy brain: a free medical check-up for every student three times each academic year.",
+  "medicalImages": [
+   "/assets/img/p/med1.webp",
+   "/assets/img/p/med2.webp",
+   "/assets/img/p/med3.webp"
+  ],
+  "partners": [
+   {
+    "name": "Al-Malik Medical & Diagnostic Center",
+    "text": "80 A Block Road, Satellite Town · 0300-9712254 · 051-4933289-90"
+   },
+   {
+    "name": "Kalsoom Medical Center",
+    "text": "Kamala Abad Road, Rawalpindi · 0300-5504767 · 0333-5315473"
+   }
+  ]
+ },
+ "faculty": {
+  "bannerText": "Teachers who keep learning, so students keep growing.",
+  "trainingIntro": "Teachers hold the power of education, so they must use it constructively and stay current with new teaching methods. Without continued growth, words like improvement and success have no meaning.",
+  "training": [
+   {
+    "title": "Introduction Course",
+    "text": "New teachers learn the school's teaching strategies and policies, with training and support during their first months or first year."
+   },
+   {
+    "title": "Foundation Course",
+    "text": "Detailed teaching methodologies are demonstrated through effective planning methods."
+   },
+   {
+    "title": "Microsoft Training Workshop",
+    "text": "ICT workshops in three sessions at the school IT lab: Prezi, MindMeister, Google Drive, TED.com and more, used in lectures and classes."
+   },
+   {
+    "title": "Wafaq-ul-Madaras Training",
+    "text": "Held every year at Quaid-e-Azam University, Islamabad: character building, record keeping, HRM, special children, communication skills and balanced assessment."
+   }
+  ],
+  "careerTitle": "Academic Guidance & Personal Development",
+  "careerParagraphs": [
+   "Our Regional Career Counselling unit helps students choose colleges and universities, complete applications and write college essays. Counsellors meet parents and students to discuss educational and personal development and guide students toward their ideal career.",
+   "The unit has direct links with colleges and universities in Pakistan and overseas, and supports students after lower secondary as they choose from a wide range of subjects."
+  ],
+  "careerImage": "/assets/img/p/hifz-students.webp"
+ },
+ "uniform": {
+  "bannerText": "Smart, comfortable and proudly gold & blue. Mandatory from Nursery to Secondary.",
+  "featureEyebrow": "New arrival",
+  "featureTitle": "The Faith School Summer Polo",
+  "featureText": "Breathable gold mesh polo with a royal-blue collar and sleeves, gold tipping and the embroidered Faith School crest — built for active summer days.",
+  "featurePoints": [
+   "Lightweight breathable mesh fabric",
+   "Royal-blue ribbed collar with gold tipping",
+   "Embroidered school crest & wordmark"
+  ],
+  "featureImage": "/assets/img/p/polo.webp",
+  "featureProduct": "polo",
+  "sizes": [
+   "4",
+   "6",
+   "8",
+   "10",
+   "12",
+   "14",
+   "16"
+  ],
+  "products": [
+   {
+    "id": "polo",
+    "name": "Summer Polo Shirt",
+    "category": "Summer · All students",
+    "groups": [
+     "boys",
+     "girls",
+     "summer"
+    ],
+    "text": "Gold mesh polo with royal-blue collar, sleeves and tipping, embroidered crest.",
+    "image": "/assets/img/p/polo.webp",
+    "badge": "NEW",
+    "colors": [
+     {
+      "hex": "#ffc21a",
+      "name": "Gold"
+     },
+     {
+      "hex": "#1f45c4",
+      "name": "Royal blue"
+     }
+    ],
+    "sized": true,
+    "price": "",
+    "visible": true
+   },
+   {
+    "id": "shirt",
+    "name": "White School Shirt",
+    "category": "Boys",
+    "groups": [
+     "boys",
+     "summer"
+    ],
+    "text": "Crisp white shirt with school monogram in summer.",
+    "image": "/assets/img/uniform/shirt.svg",
+    "badge": "",
+    "colors": [
+     {
+      "hex": "#ffffff",
+      "name": "White"
+     }
+    ],
+    "sized": true,
+    "price": "",
+    "visible": true
+   },
+   {
+    "id": "pants",
+    "name": "Dark Grey Long Pants",
+    "category": "Boys",
+    "groups": [
+     "boys"
+    ],
+    "text": "Smart dark-grey trousers for everyday wear.",
+    "image": "/assets/img/uniform/pants.svg",
+    "badge": "",
+    "colors": [
+     {
+      "hex": "#5b6170",
+      "name": "Dark grey"
+     }
+    ],
+    "sized": true,
+    "price": "",
+    "visible": true
+   },
+   {
+    "id": "coat",
+    "name": "Navy Blue School Coat",
+    "category": "Winter · All students",
+    "groups": [
+     "boys",
+     "girls",
+     "hifz",
+     "winter"
+    ],
+    "text": "Navy blazer with the school monogram — worn by every student in winter.",
+    "image": "/assets/img/uniform/coat.svg",
+    "badge": "BESTSELLER",
+    "colors": [
+     {
+      "hex": "#1b2a6b",
+      "name": "Navy"
+     }
+    ],
+    "sized": true,
+    "price": "",
+    "visible": true
+   },
+   {
+    "id": "sweater",
+    "name": "Navy Blue Sweater",
+    "category": "Winter · All students",
+    "groups": [
+     "boys",
+     "girls",
+     "hifz",
+     "winter"
+    ],
+    "text": "Warm navy V-neck sweater for the winter term.",
+    "image": "/assets/img/uniform/sweater.svg",
+    "badge": "",
+    "colors": [
+     {
+      "hex": "#1b2a6b",
+      "name": "Navy"
+     }
+    ],
+    "sized": true,
+    "price": "",
+    "visible": true
+   },
+   {
+    "id": "tie",
+    "name": "School Tie",
+    "category": "Boys",
+    "groups": [
+     "boys"
+    ],
+    "text": "Navy blue with light-grey stripes.",
+    "image": "/assets/img/uniform/tie.svg",
+    "badge": "",
+    "colors": [
+     {
+      "hex": "#1b2a6b",
+      "name": "Navy"
+     },
+     {
+      "hex": "#b9c0d6",
+      "name": "Grey"
+     }
+    ],
+    "sized": false,
+    "price": "",
+    "visible": true
+   },
+   {
+    "id": "cap",
+    "name": "Blue School Cap",
+    "category": "Boys",
+    "groups": [
+     "boys",
+     "summer"
+    ],
+    "text": "Royal-blue cap with the school crest.",
+    "image": "/assets/img/uniform/cap.svg",
+    "badge": "",
+    "colors": [
+     {
+      "hex": "#1f45c4",
+      "name": "Royal blue"
+     }
+    ],
+    "sized": false,
+    "price": "",
+    "visible": true
+   },
+   {
+    "id": "kameez",
+    "name": "White Kameez & Shalwar",
+    "category": "Girls · Hifz",
+    "groups": [
+     "girls",
+     "hifz"
+    ],
+    "text": "White kameez (monogram in summer) with white shalwar.",
+    "image": "/assets/img/uniform/kameez.svg",
+    "badge": "",
+    "colors": [
+     {
+      "hex": "#ffffff",
+      "name": "White"
+     }
+    ],
+    "sized": true,
+    "price": "",
+    "visible": true
+   },
+   {
+    "id": "dupatta",
+    "name": "Navy Scarf / Dupatta",
+    "category": "Girls",
+    "groups": [
+     "girls"
+    ],
+    "text": "Navy blue scarf or dupatta.",
+    "image": "/assets/img/uniform/dupatta.svg",
+    "badge": "",
+    "colors": [
+     {
+      "hex": "#1b2a6b",
+      "name": "Navy"
+     }
+    ],
+    "sized": false,
+    "price": "",
+    "visible": true
+   },
+   {
+    "id": "dupatta-w",
+    "name": "White Scarf / Dupatta",
+    "category": "Girls (Hifz)",
+    "groups": [
+     "girls",
+     "hifz"
+    ],
+    "text": "White scarf or dupatta for the Hifz section.",
+    "image": "/assets/img/uniform/dupatta-w.svg",
+    "badge": "",
+    "colors": [
+     {
+      "hex": "#ffffff",
+      "name": "White"
+     }
+    ],
+    "sized": false,
+    "price": "",
+    "visible": true
+   },
+   {
+    "id": "prayer-cap",
+    "name": "White Cap",
+    "category": "Boys (Hifz)",
+    "groups": [
+     "boys",
+     "hifz"
+    ],
+    "text": "White cap for Hifz boys.",
+    "image": "/assets/img/uniform/prayer-cap.svg",
+    "badge": "",
+    "colors": [
+     {
+      "hex": "#ffffff",
+      "name": "White"
+     }
+    ],
+    "sized": false,
+    "price": "",
+    "visible": true
+   },
+   {
+    "id": "shoes",
+    "name": "Black Shoes & Socks",
+    "category": "All students",
+    "groups": [
+     "boys",
+     "girls",
+     "hifz"
+    ],
+    "text": "Polished black school shoes with black socks.",
+    "image": "/assets/img/uniform/shoes.svg",
+    "badge": "",
+    "colors": [
+     {
+      "hex": "#1d1f27",
+      "name": "Black"
+     }
+    ],
+    "sized": true,
+    "price": "",
+    "visible": true
+   }
+  ],
+  "showPrices": false,
+  "note": "Sizes are by age as a rough guide — please try items on at the school office. Ask the office for current prices and availability.",
+  "realLifeText": "The blue winter jacket with crest, white shirt with the navy-and-gold tie, and our everyday uniform.",
+  "realLife": [
+   {
+    "image": "/assets/img/ev/read-1.webp",
+    "caption": "Students in the blue winter jacket"
+   },
+   {
+    "image": "/assets/img/ev/art-2.webp",
+    "caption": "White shirt with school tie"
+   },
+   {
+    "image": "/assets/img/ev/bts-4.webp",
+    "caption": "Girls' everyday uniform"
+   },
+   {
+    "image": "/assets/img/ev/class-boys.webp",
+    "caption": "Boys in white shirts and ties"
+   },
+   {
+    "image": "/assets/img/ev/girls-white.webp",
+    "caption": "Summer whites"
+   }
+  ],
+  "policyText": "Uniform as listed below is mandatory for all students from Nursery to Secondary. The school monogram is worn on summer shirts and kameez and on the navy coat.",
+  "policy": [
+   {
+    "group": "Boys",
+    "items": [
+     "White shirt (school monogram in summer)",
+     "Dark grey long pants",
+     "Navy blue coat (school monogram)",
+     "Navy blue sweater",
+     "Black shoes & socks",
+     "Blue cap",
+     "Tie: navy blue and light grey"
+    ]
+   },
+   {
+    "group": "Boys (Hifz)",
+    "items": [
+     "White kameez (school monogram in summer)",
+     "White shalwar",
+     "Navy blue coat (school monogram)",
+     "Navy blue sweater",
+     "Black shoes & socks",
+     "White cap"
+    ]
+   },
+   {
+    "group": "Girls",
+    "items": [
+     "White kameez (school monogram in summer)",
+     "White shalwar",
+     "Navy blue scarf or dupatta",
+     "Navy blue sweater",
+     "Black socks and shoes",
+     "Navy blue coat (school monogram)"
+    ]
+   },
+   {
+    "group": "Girls (Hifz)",
+    "items": [
+     "White kameez (school monogram in summer)",
+     "White shalwar",
+     "White scarf or dupatta",
+     "Navy blue sweater",
+     "Black socks and shoes",
+     "Navy blue coat (school monogram)"
+    ]
+   }
+  ]
+ },
+ "admissions": {
+  "bannerText": "Play Group to Year 10 at our branches across Islamabad, Rawalpindi and Attock.",
+  "steps": [
+   {
+    "title": "Enquire",
+    "text": "Call the admission office or send the enquiry form."
+   },
+   {
+    "title": "Visit",
+    "text": "Tour your nearest campus and meet the coordinator."
+   },
+   {
+    "title": "Register & assess",
+    "text": "Submit the form with documents and pay the registration fee; your child then takes the admission assessment."
+   },
+   {
+    "title": "Join",
+    "text": "Pay the admission fee and collect the uniform list."
+   }
+  ],
+  "documents": [
+   "Completed admission form",
+   "Copy of student's passport (if available)",
+   "Copy of student's birth certificate",
+   "4 passport-size photographs of the student",
+   "Copy of father's or mother's ID card",
+   "School leaving certificate (all except PG)",
+   "Character certificate (all except PG)",
+   "Subject selection form (Year 9 & Year 10)",
+   "Previous school record (if applicable)",
+   "Last exam result"
+  ],
+  "fees": [
+   {
+    "charge": "Tuition fee",
+    "details": "12 monthly instalments, paid before the 10th of every month at the admin office or bank. Increases by 10% every year.",
+    "when": "Monthly"
+   },
+   {
+    "charge": "Admission fee",
+    "details": "Charged once, at the time of admission.",
+    "when": "Once"
+   },
+   {
+    "charge": "Annual fee",
+    "details": "Charged once each academic year.",
+    "when": "Yearly"
+   },
+   {
+    "charge": "Stationery charges",
+    "details": "Art and craft, poster painting, calligraphic pages and club material.",
+    "when": "Yearly"
+   },
+   {
+    "charge": "Summer work & programme fee",
+    "details": "Covers the summer work and summer programme.",
+    "when": "Yearly"
+   }
+  ],
+  "feeNote": "For current fee amounts, please contact the admission office.",
+  "formTitle": "Request a Call Back",
+  "formText": "Leave your details and the admission office will call you.",
+  "formPoints": [
+   "Play Group (age 3+) to Year 10",
+   "Nazra compulsory, Hifz-ul-Quran optional",
+   "Uniform list provided on admission"
+  ],
+  "classes": [
+   "Play Group / Nursery / Prep",
+   "Primary (Years 1–5)",
+   "Lower Secondary (Years 6–8)",
+   "Secondary (Years 9–10)",
+   "Hifz-ul-Quran"
+  ],
+  "assessmentTitle": "Admission Assessment",
+  "assessmentText": "Every child is assessed in a way that suits their age, so we can place them in the right class.",
+  "assessment": [
+   {
+    "title": "Play Group",
+    "text": "Classroom observation while the child settles in and plays with others."
+   },
+   {
+    "title": "KG & Prep",
+    "text": "Individual development testing of early skills, language and number work."
+   },
+   {
+    "title": "Year 1 to Year 9",
+    "text": "Admission tests in English and Mathematics, checked by teachers and a mentor."
+   },
+   {
+    "title": "Decision",
+    "text": "Accepted, conditional acceptance, or waitlisted — shared with parents after the assessment."
+   }
+  ],
+  "assessmentNote": "Conditional acceptance is granted for one year, after which admission is confirmed on the basis of the student's performance. A previous school report, student interview and parent interview may also be considered.",
+  "disclaimer": "The information on this website is believed to be correct at the time of publishing, but the school reserves the right, at its discretion, at any time and for any reason, to make changes to the services offered by the school."
+ },
+ "faq": {
+  "bannerText": "Quick answers for parents.",
+  "image": "/assets/img/ev/smile.webp",
+  "items": [
+   {
+    "q": "Which classes does The Faith School offer?",
+    "a": "From Play Group (age 3+) through Nursery and Prep, Primary (Years 1–5), Lower Secondary (Years 6–8) and Secondary (Years 9–10, ages 14–16)."
+   },
+   {
+    "q": "Is Quran education part of the curriculum?",
+    "a": "Yes. Nazra is compulsory for all students, and Hifz-ul-Quran is available as an optional programme with its own uniform. Teaching is English medium."
+   },
+   {
+    "q": "Which documents are needed for admission?",
+    "a": "The completed admission form, birth certificate, 4 passport-size photos, a copy of the father's or mother's ID card, the student's passport (if available), school leaving and character certificates (all except Play Group), subject selection form (Years 9 & 10), previous school record (if applicable) and the last exam result."
+   },
+   {
+    "q": "Is there an admission test?",
+    "a": "Yes. Play Group children are observed in class, KG and Prep children take an individual development test, and Year 1 to Year 9 students take English and Mathematics tests. Admission may be accepted, conditional (for one year, based on performance) or waitlisted."
+   },
+   {
+    "q": "How is the tuition fee paid?",
+    "a": "Tuition is divided into 12 monthly instalments, paid at the admin office or bank before the 10th of every month. Tuition fees increase by 10% every year."
+   },
+   {
+    "q": "What other charges are there?",
+    "a": "An admission fee at the time of admission, plus a yearly annual fee, stationery charges (art & craft, poster painting, calligraphic pages, club material) and summer work & programme fee."
+   },
+   {
+    "q": "What is the school uniform?",
+    "a": "Uniform is mandatory from Nursery to Secondary. See the Uniform page for every item for boys, girls and the Hifz section, including the new gold-and-blue summer polo."
+   },
+   {
+    "q": "How will I know how my child is doing?",
+    "a": "The Principal and Coordinator observe each student's reading, writing and spoken level every week, and discuss the assessment with parents in the monthly parent–teacher meeting."
+   },
+   {
+    "q": "Do students get medical check-ups?",
+    "a": "Yes — a free medical check-up for every student three times in each academic year."
+   },
+   {
+    "q": "What happens during summer vacation?",
+    "a": "Students visit school twice a month to review summer work and readers with teachers. Students who complete all visits receive a certificate."
+   },
+   {
+    "q": "Can school policies or services change?",
+    "a": "The information on this website is believed to be correct at the time of publishing, but the school reserves the right, at its discretion, at any time and for any reason, to make changes to the services offered by the school."
+   }
+  ]
+ },
+ "contact": {
+  "bannerText": "We'd love to hear from you.",
+  "locations": [
+   {
+    "label": "Head Office · Research & Development Centre",
+    "title": "KRL Road Campus",
+    "address": "Chattri Chowk, KRL Road, Rawalpindi",
+    "phones": [
+     "0318-5211450",
+     "0344-5842886"
+    ]
+   },
+   {
+    "label": "Attock City Campus",
+    "title": "People Colony",
+    "address": "People Colony, Opp. Ladies Park, Attock",
+    "phones": [
+     "0313-7005577",
+     "0321-9835516"
+    ]
+   }
+  ],
+  "formText": "For admissions, uniform or general questions, call us or send a message and we'll get back to you.",
+  "otherPhones": [
+   "0300-5196094",
+   "0312-9835516"
+  ],
+  "hours": "Monday to Friday, school hours"
+ },
+ "social": {
+  "bannerText": "Follow daily life, events and achievements across our campuses.",
+  "eyebrow": "Stay connected",
+  "title": "Our Social Media",
+  "intro": "Every campus shares classroom activities, celebrations and announcements on its own page. Pick a campus to see its latest posts.",
+  "fbTitle": "Latest from Facebook",
+  "fbText": "Live posts from our campus pages, updated automatically.",
+  "pages": [
+   {
+    "name": "Attock City Campus",
+    "region": "Attock",
+    "url": "https://www.facebook.com/faithschoolattock",
+    "feed": true,
+    "visible": true
+   },
+   {
+    "name": "KRL Road Campus",
+    "region": "Rawalpindi",
+    "url": "https://www.facebook.com/100063895036939",
+    "feed": true,
+    "visible": true
+   },
+   {
+    "name": "Frash Town Campus",
+    "region": "Islamabad",
+    "url": "https://www.facebook.com/fssftc",
+    "feed": true,
+    "visible": true
+   },
+   {
+    "name": "Shahbagh Campus",
+    "region": "Kallar",
+    "url": "https://www.facebook.com/faithshahbagh",
+    "feed": true,
+    "visible": true
+   },
+   {
+    "name": "Haji Shah Campus",
+    "region": "Attock",
+    "url": "https://www.facebook.com/100057493837444",
+    "feed": true,
+    "visible": true
+   },
+   {
+    "name": "Model Town Campus",
+    "region": "Islamabad",
+    "url": "https://www.facebook.com/faithschoolmodeltown",
+    "feed": false,
+    "visible": true
+   }
+  ],
+  "featuredTitle": "Featured Posts",
+  "featuredText": "Highlights chosen by our team.",
+  "featured": [],
+  "instaTitle": "On Instagram",
+  "instaText": "Moments from our classrooms and events.",
+  "instagramUrl": "",
+  "instaPosts": [],
+  "followTitle": "Follow The Faith School"
+ },
+ "franchise": {
+  "bannerText": "Bring a trusted school brand — modern education with an Islamic perspective — to your community.",
+  "eyebrow": "Franchise opportunity",
+  "title": "Partner with The Faith School System",
+  "paragraphs": [
+   "The Faith School System combines international-standard learning with Nazra and Hifz-ul-Quran, so children excel in this life and the life hereafter. Families across Islamabad, Rawalpindi and Attock already trust our campuses.",
+   "We are inviting education-minded partners to open new Faith School campuses. You bring the commitment and the building; we bring the name, the curriculum, the training and the systems that make a school successful."
+  ],
+  "points": [
+   "A recognised name and the motto “Excellence with Peace of Mind and Soul”",
+   "A complete, ready-to-teach curriculum from Play Group to Year 10",
+   "Training, systems and support from our head office and R&D centre"
+  ],
+  "image": "/assets/img/ev/assembly.webp",
+  "highlights": [
+   {
+    "value": "PG–10",
+    "label": "Play Group to Year 10"
+   },
+   {
+    "value": "IPC",
+    "label": "International Primary Curriculum"
+   },
+   {
+    "value": "300",
+    "label": "Character concepts"
+   },
+   {
+    "value": "4",
+    "label": "Teacher training courses"
+   }
+  ],
+  "whyTitle": "Why Partner With Us",
+  "whyText": "A proven school model, ready for your city.",
+  "why": [
+   {
+    "icon": "/assets/img/icon1.webp",
+    "title": "Trusted brand",
+    "text": "A school name parents already know and trust, with a clear identity, crest and values."
+   },
+   {
+    "icon": "/assets/img/icon2.webp",
+    "title": "Complete curriculum",
+    "text": "International Primary Curriculum, Oxford readers and our Complete Child Grooming Programme."
+   },
+   {
+    "icon": "/assets/img/icon3.webp",
+    "title": "Quran integrated",
+    "text": "Nazra and Hifz-ul-Quran run alongside English-medium academics in every campus."
+   },
+   {
+    "icon": "/assets/img/icon4.webp",
+    "title": "Teacher training",
+    "text": "Introduction, foundation and specialised courses keep your staff confident and consistent."
+   },
+   {
+    "icon": "/assets/img/icon5.webp",
+    "title": "Ready systems",
+    "text": "Admission, fee, exam and operations manuals, plus school management software."
+   },
+   {
+    "icon": "/assets/img/icon6.webp",
+    "title": "Marketing support",
+    "text": "Launch campaign, admission materials, social media guidance and this website."
+   }
+  ],
+  "supportTitle": "What You Receive",
+  "supportText": "Everything needed to open and run a Faith School campus.",
+  "support": [
+   {
+    "title": "Brand & identity",
+    "text": "Name, crest, signage, stationery and uniform guidelines."
+   },
+   {
+    "title": "Campus setup",
+    "text": "Guidance on building layout, classrooms, furniture and play areas."
+   },
+   {
+    "title": "Curriculum & books",
+    "text": "Syllabus, lesson plans, assessments and book lists for every class."
+   },
+   {
+    "title": "Staff training",
+    "text": "Pre-opening training for teachers, Quran teachers and management."
+   },
+   {
+    "title": "School software",
+    "text": "Systems for admissions, attendance, fees and results."
+   },
+   {
+    "title": "Admissions launch",
+    "text": "Opening campaign, open-day plan and marketing material."
+   },
+   {
+    "title": "Uniform & supplies",
+    "text": "Access to the official uniform and approved suppliers."
+   },
+   {
+    "title": "Ongoing quality support",
+    "text": "Academic monitoring, visits and continuous guidance from head office."
+   }
+  ],
+  "modelsTitle": "Campus Models",
+  "modelsText": "Start with the model that suits your building and community.",
+  "models": [
+   {
+    "name": "Pre-School Campus",
+    "classes": "Play Group – Prep",
+    "badge": "",
+    "text": "An early years campus focused on play-based learning, phonics, Nazra and character building.",
+    "points": [
+     "Early years curriculum",
+     "Nazra Quran",
+     "Small building is enough to start"
+    ]
+   },
+   {
+    "name": "Primary Campus",
+    "classes": "Play Group – Year 5",
+    "badge": "Popular",
+    "text": "Early years plus primary classes with the International Primary Curriculum and Hifz option.",
+    "points": [
+     "IPC primary curriculum",
+     "Nazra & Hifz programmes",
+     "Library, computer and activity rooms"
+    ]
+   },
+   {
+    "name": "Complete School",
+    "classes": "Play Group – Year 10",
+    "badge": "Flagship",
+    "text": "The full Faith School experience through to secondary and board examinations.",
+    "points": [
+     "Complete curriculum to Year 10",
+     "Science and computer labs",
+     "Houses, sports and competitions"
+    ]
+   }
+  ],
+  "requirementsTitle": "Who Can Apply",
+  "requirements": [
+   "A passion for education and Islamic values",
+   "A suitable building in a residential area, with safe classrooms, a play area and washrooms",
+   "Investment capacity for setup, furniture and the first year of running costs",
+   "A principal or manager to run the campus day to day",
+   "Commitment to Faith School standards, curriculum and uniform"
+  ],
+  "investmentTitle": "Investment & Fees",
+  "investmentText": "The franchise fee, setup cost and royalty depend on the campus model and city. A full breakdown and feasibility plan are shared in a one-to-one meeting with our franchise team.",
+  "stepsTitle": "How It Works",
+  "steps": [
+   {
+    "title": "Send an enquiry",
+    "text": "Fill in the form with your city, background and building details."
+   },
+   {
+    "title": "Meet our team",
+    "text": "A meeting to explain the model, answer questions and understand your plans."
+   },
+   {
+    "title": "Site visit & approval",
+    "text": "Our team visits the proposed building and area."
+   },
+   {
+    "title": "Sign the agreement",
+    "text": "Agreement signed and your area reserved."
+   },
+   {
+    "title": "Setup & training",
+    "text": "Campus prepared, staff hired and trained, admissions campaign launched."
+   },
+   {
+    "title": "Launch & grow",
+    "text": "Your campus opens with continuous support from head office."
+   }
+  ],
+  "faqTitle": "Franchise FAQs",
+  "faq": [
+   {
+    "q": "Do I need experience of running a school?",
+    "a": "No. Experience helps, but our training, manuals and support team guide new partners through setup and day-to-day running."
+   },
+   {
+    "q": "Can I convert my existing school?",
+    "a": "Yes. Existing schools can join and move to the Faith School curriculum, branding and standards with our help."
+   },
+   {
+    "q": "How long does it take to open?",
+    "a": "It depends on the building and model. The timeline is agreed during the meeting and site visit."
+   },
+   {
+    "q": "How much investment is needed?",
+    "a": "It depends on the campus model and city. Our team shares a full breakdown in a one-to-one meeting."
+   }
+  ],
+  "formTitle": "Franchise Enquiry",
+  "formText": "Tell us about yourself and your proposed location. Our franchise team will call you within 2 working days.",
+  "formPoints": [
+   "No obligation — first meeting is free",
+   "Details kept confidential",
+   "Guidance from our head office team"
+  ]
+ }
+}

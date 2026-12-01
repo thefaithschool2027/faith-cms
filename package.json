@@ -1,0 +1,34 @@
+{
+  "name": "faith-school-cms",
+  "version": "1.0.0",
+  "description": "The Faith School website with a full admin panel (CMS). Developed by Syed Muhammad Tayyab.",
+  "private": true,
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node scripts/verify-build.js",
+    "lint": "node scripts/verify-build.js --syntax-only",
+    "db:migrate": "node scripts/migrate.js",
+    "db:validate": "node scripts/migrate.js --validate",
+    "db:migrate-local": "node scripts/migrate-local-to-neon.js",
+    "seed:reset": "node scripts/reset.js",
+    "test": "node scripts/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@vercel/blob": "^0.27.0",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "jose": "^5.9.6",
+    "pg": "^8.13.1"
+  },
+  "optionalDependencies": {
+    "@electric-sql/pglite": "^0.2.15"
+  },
+  "author": "Syed Muhammad Tayyab",
+  "license": "UNLICENSED"
+}

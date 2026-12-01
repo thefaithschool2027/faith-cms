@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin Panel | The Faith School</title>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Audiowide&family=DM+Sans:wght@400;500;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<!-- The Faith School — Admin Panel. Developed by Syed Muhammad Tayyab -->
+<div class="credit-bar">Developed by <a href="https://syed-m-tayyab-portfolio.netlify.app/" target="_blank" rel="noopener">Syed Muhammad Tayyab</a></div>
+
+<section id="login" class="login" hidden>
+  <form class="login-card" id="loginForm" autocomplete="on">
+    <div class="login-brand"><img src="/assets/img/logo.webp" alt="" width="52" height="65"><div class="wm"><b>FAITH</b><span>SCHOOL</span></div></div>
+    <h1>Admin Panel</h1>
+    <p class="slogan">Excellence with Peace <em>of Mind and Soul</em></p>
+    <p class="muted">Sign in to manage the website.</p>
+    <label for="lEmail">Email</label>
+    <input id="lEmail" name="email" type="email" autocomplete="username" required>
+    <label for="lPass">Password</label>
+    <div class="pw"><input id="lPass" name="password" type="password" autocomplete="current-password" required><button type="button" class="eye" aria-label="Show password">👁</button></div>
+    <button class="btn gold block" type="submit">Sign in</button>
+    <p class="err" id="loginErr" role="alert"></p>
+    <a class="muted small" href="/">← Back to website</a>
+  </form>
+</section>
+
+<div id="app" class="app" hidden>
+  <aside class="side" id="side">
+    <a class="side-brand" href="#dashboard"><img src="/assets/img/logo.webp" alt="" width="36" height="45"><div class="wm"><b>FAITH</b><span>ADMIN</span></div></a>
+    <nav id="nav" aria-label="Admin sections"></nav>
+    <div class="side-foot">Developed by <a href="https://syed-m-tayyab-portfolio.netlify.app/" target="_blank" rel="noopener">Syed Muhammad Tayyab</a></div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+      <div class="top-title" id="topTitle">Dashboard</div>
+      <div class="top-actions">
+        <a class="btn ghost sm" href="/" target="_blank" rel="noopener">View website ↗</a>
+        <div class="who"><span id="whoName"></span><small id="whoEmail"></small></div>
+        <button class="btn sm" id="logout">Sign out</button>
+      </div>
+    </header>
+    <div id="banner"></div>
+    <main id="view" class="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<div id="modal" class="modal" hidden><div class="modal-card" role="dialog" aria-modal="true"><div id="modalBody"></div></div></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/admin/admin.js"></script>
+</body>
+</html>
