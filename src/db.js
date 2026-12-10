@@ -12,6 +12,7 @@ let dbPromise = null;
 let activeDb = null;
 let mode = 'unknown';
 
+
 function connectionString() {
   return (
     process.env.DATABASE_URL ||
