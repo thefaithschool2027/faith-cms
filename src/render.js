@@ -169,7 +169,7 @@ function head(c, title, active, desc) {
 <script>try{var t=JSON.parse(localStorage.getItem('faith-theme'));if(t)document.documentElement.dataset.theme=t}catch(e){}try{if(sessionStorage.getItem('faith-intro'))document.documentElement.classList.add('no-intro')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=DM+Sans:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@500&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v=2">
 <script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>
 </head>
 <body>
@@ -217,7 +217,7 @@ function foot(c) {
 </footer>
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden><button type="button" class="lb-x" aria-label="Close">✕</button><button type="button" class="lb-p" aria-label="Previous photo">‹</button><img alt=""><button type="button" class="lb-n" aria-label="Next photo">›</button><span class="lb-c"></span></div>
 <button class="top-btn" id="topBtn" type="button" aria-label="Back to top">↑</button>
-<script src="/assets/js/main.js"></script>
+<script src="/assets/js/main.js?v=2"></script>
 </body>
 </html>`;
 }
