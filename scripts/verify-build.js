@@ -18,6 +18,7 @@ const jsFiles = [
   'src/db.js',
   'src/env.js',
   'src/render.js',
+  'src/resources.js',
   'src/storage.js',
   'scripts/manifest.js',
   'scripts/migrate.js',
@@ -61,8 +62,10 @@ for (const f of sqlFiles) {
 }
 console.log(`   Verified ${sqlFiles.length} migration file(s): ${sqlFiles.join(', ')}`);
 
-console.log('4. Refreshing built-in admin asset manifest...');
+console.log('4. Refreshing built-in admin asset & syllabus manifests...');
 require('./manifest');
+const syllabusItems = require('../src/resources').buildManifest();
+console.log(`syllabus-manifest.json: ${syllabusItems.length} resource(s)`);
 
 console.log('5. Verifying Express app and @vercel/blob private storage support...');
 const blobSdk = require('@vercel/blob');

@@ -228,4 +228,74 @@ $$('[data-model]').forEach(a=>a.addEventListener('click',()=>{const s=$('#fr5');
   }
  }
 }
+
+/* ---------- study resources: category filter, search & syllabus reader ---------- */
+{
+ const groups=$('#resGroups');
+ if(groups){
+  const cats=$$('[data-res-cat]'),search=$('#resSearch'),empty=$('#resEmpty'),reset=$('#resReset');
+  let activeCat='all',q='';
+  const apply=()=>{
+   let total=0;
+   $$('[data-cat-group]',groups).forEach(g=>{
+    let vis=0;
+    $$('.res-card',g).forEach(c=>{
+     const matchCat=activeCat==='all'||c.dataset.cat===activeCat;
+     const matchQ=!q||(c.dataset.q||'').includes(q);
+     const show=matchCat&&matchQ;
+     c.hidden=!show;
+     if(show){vis++;total++}
+    });
+    g.hidden=vis===0;
+   });
+   if(empty)empty.hidden=total>0;
+  };
+  cats.forEach(b=>b.addEventListener('click',()=>{
+   activeCat=b.dataset.resCat;
+   cats.forEach(x=>x.setAttribute('aria-pressed',x===b));
+   apply();
+  }));
+  if(search)search.addEventListener('input',()=>{q=search.value.trim().toLowerCase();apply()});
+  if(reset)reset.addEventListener('click',()=>{
+   activeCat='all';q='';
+   if(search)search.value='';
+   cats.forEach(x=>x.setAttribute('aria-pressed',x.dataset.resCat==='all'));
+   apply();
+  });
+
+  const modal=$('#resModal'),dataEl=$('#resData');
+  let resMap={};
+  if(dataEl){try{resMap=JSON.parse(dataEl.textContent||'{}')}catch(e){}}
+  if(modal){
+   let lastFocus=null;
+   const titleEl=$('#resModalTitle'),gradeEl=$('#resModalGrade'),dlEl=$('#resModalDl'),bodyEl=$('#resModalBody'),closeBtn=$('#resModalClose');
+   const close=()=>{modal.hidden=true;document.documentElement.classList.remove('pros-lock');lastFocus&&lastFocus.focus&&lastFocus.focus({preventScroll:true})};
+   const open=id=>{
+    const item=resMap[id];if(!item)return;
+    lastFocus=document.activeElement;
+    gradeEl.textContent=`${item.grade} · ${item.extLabel}${item.size?' · '+item.size:''}`;
+    titleEl.textContent=item.title;
+    dlEl.href=item.url;dlEl.setAttribute('download',item.filename);
+    bodyEl.innerHTML='';
+    if(item.summary){const p=document.createElement('p');p.className='res-note';p.textContent=item.summary;bodyEl.appendChild(p)}
+    (item.sections||[]).forEach(sec=>{
+     const box=document.createElement('div');box.className='res-sec';
+     const h=document.createElement('h3');h.textContent=sec.heading;box.appendChild(h);
+     if(sec.items&&sec.items.length){
+      const ul=document.createElement('ul');
+      sec.items.forEach(txt=>{const li=document.createElement('li');li.textContent=txt;ul.appendChild(li)});
+      box.appendChild(ul);
+     }
+     bodyEl.appendChild(box);
+    });
+    modal.hidden=false;document.documentElement.classList.add('pros-lock');
+    closeBtn&&closeBtn.focus({preventScroll:true});
+   };
+   document.addEventListener('click',e=>{const b=e.target.closest('[data-res-open]');if(b){e.preventDefault();open(b.dataset.resOpen)}});
+   closeBtn&&closeBtn.addEventListener('click',close);
+   modal.addEventListener('click',e=>{if(e.target===modal)close()});
+   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)close()});
+  }
+ }
+}
 }

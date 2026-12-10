@@ -2,6 +2,8 @@
    Every page is rendered from the database content, so admin changes appear everywhere.
    Developed by Syed Muhammad Tayyab */
 
+const { getResources } = require('./resources');
+
 const PAGES = [
   { slug: 'index', path: '/', title: 'Home', nav: 'Home' },
   { slug: 'about', path: '/about', title: 'About Us', group: 'About' },
@@ -9,6 +11,7 @@ const PAGES = [
   { slug: 'faq', path: '/faq', title: 'FAQs', group: 'About' },
   { slug: 'social', path: '/social', title: 'Social Media', group: 'About' },
   { slug: 'academics', path: '/academics', title: 'Academics', nav: 'Academics' },
+  { slug: 'study-resources', path: '/study-resources', title: 'Study Resources', nav: 'Study Resources' },
   { slug: 'student-life', path: '/student-life', title: 'Student Life', nav: 'Student Life' },
   { slug: 'uniform', path: '/uniform', title: 'School Uniform', nav: 'Uniform' },
   { slug: 'branches', path: '/branches', title: 'Campuses', nav: 'Branches' },
@@ -25,6 +28,7 @@ const ALLP = [
     ['social', 'Live posts from our campuses', 'M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z'],
     ['faq', 'Answers for parents', 'M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z']]],
   ['Learning', [['academics', 'Play Group to Year 10', 'M22 10 12 5 2 10l10 5 10-5zM6 12v5c3 2 9 2 12 0v-5'],
+    ['study-resources', 'Syllabi & test preparation', 'M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5V5a2 2 0 0 1 2-2h14v14H6.5A2.5 2.5 0 0 0 4 19.5z'],
     ['student-life', 'Events, sports and facilities', 'M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z'],
     ['uniform', 'Uniform shop and policy', 'M16 3l5 4-3 3-2-1v12H8V9l-2 1-3-3 5-4c1 1.5 2.5 2 4 2s3-.5 4-2z']]],
   ['Join us', [['branches', 'Find your nearest campus', 'M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z'],
@@ -122,12 +126,13 @@ function valueTree(values) {
 
 /* ---------- shared layout ---------- */
 function navHtml(active) {
-  // three category menus (Explore / Learning / Join us) built from the same list as the "All pages" panel
-  return ALLP.map(([g, items]) => {
+  // three category menus (Explore / Learning / Join us) built from the same list as the "All pages" panel + direct Study Resources link
+  const groups = ALLP.map(([g, items]) => {
     const list = items.map(([sl, d, icon]) => [PAGES.find(p => p.slug === sl), d, icon]).filter(x => x[0]);
     const isOn = list.some(([p]) => p.slug === active);
     return `<div class="dd${isOn ? ' on' : ''}"><button type="button" aria-expanded="false" aria-haspopup="true">${e(g)}</button><div class="ddm">${list.map(([p, d, icon]) => `<a href="${p.path}"${p.slug === active ? ' class="on" aria-current="page"' : ''}><span class="ddi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icon}"/></svg></span><span><b>${e(p.title)}</b><small>${e(d)}</small></span></a>`).join('')}</div></div>`;
   }).join('');
+  return `${groups}<a href="/study-resources"${active === 'study-resources' ? ' class="on" aria-current="page"' : ''}>Study Resources</a>`;
 }
 
 const sloganBand = s => s.tagline ? `<section class="slogan-band" aria-label="Our motto"><div class="wrap"><p class="sb-text">${slogan(s.tagline)}</p><img src="${logo(s)}" alt="" width="120" height="151" loading="lazy"></div></section>` : '';
@@ -297,7 +302,23 @@ function eventCards(items) {
   });
 }
 
-/* ================= PAGES ================= */
+function studyPromoBand() {
+  const { items } = getResources();
+  if (!items.length) return '';
+  const grades = items.slice(0, 8).map(it => `<a class="sr-pill" href="/study-resources#${e(it.id)}">${e(it.grade)}</a>`).join('');
+  return `<section class="sec alt"><div class="wrap"><div class="study-promo rv">
+ <div class="sp-copy"><span class="eyebrow">Study Resources &amp; Test Preparation</span><h2>Prepare Better. Learn Smarter.</h2><p>Access your class syllabi, test preparation materials, and essential academic resources in one convenient place.</p>
+  <div class="sp-pills">${grades}</div>
+  <div class="sp-actions"><a class="btn gold" href="/study-resources">Explore Study Resources →</a><a class="btn line" href="/admissions">Admission Process</a></div>
+ </div>
+ <div class="sp-box">
+  <div class="sp-stat"><b>${items.length}</b><span>Official Syllabi</span></div>
+  <div class="sp-stat"><b>Prep – 7</b><span>Classes Covered</span></div>
+  <div class="sp-stat"><b>3</b><span>Core Subjects</span></div>
+  <div class="sp-note">View syllabus topics online or download original documents anytime.</div>
+ </div>
+</div></div></section>`;
+}
 const R = {};
 
 R.index = c => {
@@ -321,7 +342,8 @@ ${strip(h.strip)}
 ${sloganBand(s)}
 ${prosBand(s)}
 <section class="sec"><div class="wrap"><div class="headrow rv"><div><span class="eyebrow">Academics</span><h2>${e(h.academicsTitle)}</h2></div><a class="btn" href="/academics">View Academics ↗</a></div><div class="grid g4">${stageCards(c.academics.stages)}</div></div></section>
-<section class="sec alt"><div class="wrap">${rail(c, h.uniformTitle, h.uniformText)}<div style="text-align:center;margin-top:10px"><a class="btn" href="/uniform">See Full Uniform Guide ↗</a></div></div></section>
+${studyPromoBand()}
+<section class="sec"><div class="wrap">${rail(c, h.uniformTitle, h.uniformText)}<div style="text-align:center;margin-top:10px"><a class="btn" href="/uniform">See Full Uniform Guide ↗</a></div></div></section>
 <section class="sec"><div class="wrap"><div class="headrow rv"><div><span class="eyebrow">Campuses</span><h2>${e(h.campusesTitle)}</h2></div><a class="btn" href="/branches">All Campuses ↗</a></div><div class="grid g3">${campusCards(camp)}</div></div></section>
 <section class="sec alt"><div class="wrap">${center(c.about.leadersEyebrow || 'Advisory Board', c.about.leadersTitle || 'Our Advisory Board', c.about.leadersIntro)}<div class="grid g2">${leaders(c.about.leaders)}</div></div></section>
 <section class="sec"><div class="wrap two">
@@ -593,11 +615,86 @@ ${models.length ? `<section class="sec alt"><div class="wrap">${center('Choose y
 </div></section>`;
 };
 
+const FILE_ICONS = {
+  pdf: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6M9 11h3"/></svg>',
+  docx: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h6M8 9h2"/></svg>',
+  img: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>',
+};
+function fileIcon(extName) {
+  if (extName === 'pdf') return FILE_ICONS.pdf;
+  if (['png', 'jpg', 'jpeg', 'webp'].includes(extName)) return FILE_ICONS.img;
+  return FILE_ICONS.docx;
+}
+
+R['study-resources'] = c => {
+  const { items, categories } = getResources();
+  const payload = {};
+  for (const it of items) {
+    if (it.sections && it.sections.length) {
+      payload[it.id] = { title: it.title, grade: it.grade, url: it.url, filename: it.filename, size: it.size, extLabel: it.extLabel, summary: it.summary, sections: it.sections };
+    }
+  }
+  const catTabs = categories.length > 1
+    ? `<button type="button" data-res-cat="all" aria-pressed="true">All Resources (${items.length})</button>${categories.map(cat => `<button type="button" data-res-cat="${e(cat.id)}" aria-pressed="false">${e(cat.name)} (${cat.items.length})</button>`).join('')}`
+    : '';
+
+  const renderCard = it => {
+    const viewBtn = it.ext === 'pdf' || ['png', 'jpg', 'jpeg', 'webp'].includes(it.ext)
+      ? `<a class="btn sm" href="${e(it.url)}" target="_blank" rel="noopener">${BOOK}View Online</a>`
+      : it.canViewInline
+        ? `<button type="button" class="btn sm" data-res-open="${e(it.id)}">${BOOK}View Syllabus</button>`
+        : '';
+    return `<article class="card res-card rv" id="${e(it.id)}" data-cat="${e(it.categoryId)}" data-q="${e((it.title + ' ' + it.grade + ' ' + it.subjects.join(' ') + ' ' + it.filename).toLowerCase())}">
+ <div class="res-top">
+  <span class="res-ic ${e(it.ext)}">${fileIcon(it.ext)}</span>
+  <div class="res-badges"><span class="res-grade">${e(it.grade)}</span><span class="res-ext">${e(it.extLabel)}${it.size ? ` · ${e(it.size)}` : ''}</span></div>
+ </div>
+ <h3>${e(it.title)}</h3>
+ <p class="res-desc">${e(it.summary)}</p>
+ ${it.subjects.length ? `<div class="chips res-chips">${it.subjects.map(s => `<span>${e(s)}</span>`).join('')}</div>` : ''}
+ <div class="res-actions">${viewBtn}<a class="btn line sm" href="${e(it.url)}" download="${e(it.filename)}">${DL}Download</a></div>
+</article>`;
+  };
+
+  const sectionsHtml = categories.length
+    ? categories.map((cat, idx) => `<div class="res-group" data-cat-group="${e(cat.id)}">
+ <div class="res-ghead rv"><div><span class="eyebrow">Category ${String(idx + 1).padStart(2, '0')}</span><h2>${e(cat.name)}</h2><p>${e(cat.description)}</p></div><span class="res-count">${cat.items.length} ${cat.items.length === 1 ? 'document' : 'documents'}</span></div>
+ <div class="grid g3">${cat.items.map(renderCard).join('')}</div>
+</div>`).join('')
+    : `<div class="card res-empty"><h3>No Study Resources Available</h3><p>Study resources and syllabi will appear here as soon as they are uploaded.</p></div>`;
+
+  return `${banner('Study Resources & Test Preparation', 'Study Resources', 'Access your class syllabi, admission test preparation materials, and academic resources in one convenient place.')}
+<section class="sec"><div class="wrap">
+ ${items.length ? `<div class="res-toolbar rv">
+  <div class="filters res-filters" role="group" aria-label="Filter resources by level">${catTabs}</div>
+  <div class="res-search"><label class="sr" for="resSearch">Search syllabi by class or subject</label><input id="resSearch" type="search" placeholder="Search class, grade, or subject…" autocomplete="off"></div>
+ </div>` : ''}
+ <div id="resGroups">${sectionsHtml}</div>
+ <div class="card res-empty" id="resEmpty" hidden>
+  <h3>No matching resources found</h3>
+  <p>Try clearing your search or selecting a different class category.</p>
+  <button type="button" class="btn sm" id="resReset">Show All Resources</button>
+ </div>
+</div></section>
+<div class="res-modal" id="resModal" role="dialog" aria-modal="true" aria-labelledby="resModalTitle" hidden>
+ <div class="res-box">
+  <div class="res-mhead">
+   <div><span class="res-grade" id="resModalGrade"></span><h2 id="resModalTitle"></h2></div>
+   <div class="res-mtools"><a class="btn gold sm" id="resModalDl" href="#" download>${DL}Download</a><button type="button" class="res-mx" id="resModalClose" aria-label="Close syllabus viewer">✕</button></div>
+  </div>
+  <div class="res-mbody" id="resModalBody"></div>
+ </div>
+</div>
+<script id="resData" type="application/json">${JSON.stringify(payload).replace(/</g, '\\u003c')}</script>
+${cta(c)}`;
+};
+
 R['404'] = c => `${banner('Page Not Found', '404', 'The page you are looking for does not exist or has moved.')}<section class="sec"><div class="wrap" style="text-align:center"><a class="btn" href="/">Go to the Home Page</a></div></section>`;
 
 const DESC = {
   about: 'About {s} — vision, mission, core values and advisory board.',
   academics: 'Academics at {s} — Early Years, Primary, Lower Secondary and Secondary, IPC, CCGP and 300 Concepts.',
+  'study-resources': 'Study resources, admission assessment syllabi, and test preparation materials for {s} (Prep to Grade 7).',
   branches: 'Campuses of {s} across Islamabad, Rawalpindi and Attock.',
   faculty: 'Faculty development at {s} — teacher training programmes and career counselling.',
   'student-life': 'Student life at {s} — facilities, events, sports, houses, competitions, library and medical care.',

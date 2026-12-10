@@ -15,7 +15,7 @@ async function req(path, opts = {}) {
 (async () => {
   console.log('Testing', BASE);
   console.log('Public pages');
-  for (const p of ['/', '/about', '/faculty', '/faq', '/academics', '/student-life', '/uniform', '/branches', '/admissions', '/franchise', '/social', '/contact', '/admin/', '/robots.txt', '/sitemap.xml', '/api/health'])
+  for (const p of ['/', '/about', '/faculty', '/faq', '/academics', '/study-resources', '/student-life', '/uniform', '/branches', '/admissions', '/franchise', '/social', '/contact', '/admin/', '/robots.txt', '/sitemap.xml', '/api/health'])
     ok((await req(p)).status === 200, `GET ${p} → 200`);
   ok((await req('/no-such-page')).status === 404, '404 page');
 
