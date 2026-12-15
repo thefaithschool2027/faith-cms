@@ -142,7 +142,7 @@ function slogan(t) {
   return m ? `<span>${e(m[1])}</span> <em>${e(m[2])}</em>` : `<span>${e(t)}</span>`;
 }
 function brand(s, cls = '') {
-  return `<a class="brand ${cls}" href="/" aria-label="${e(s.schoolName)} — home"><img src="${logo(s)}" alt="" width="48" height="60"><span class="wm" style="display:inline-flex; flex-direction:column; align-items:flex-start; width:fit-content; max-width:100%; font-family:'Trebuchet MS','Arial Black',sans-serif; line-height:1; user-select:none;">
+  return `<a class="brand ${cls}" href="/" aria-label="${e(s.schoolName)} — home"><img src="${logo(s)}" alt="" width="48" height="60"><span style="display:inline-flex; flex-direction:column; align-items:flex-start; width:fit-content; max-width:100%; font-family:'Trebuchet MS','Arial Black',sans-serif; line-height:1; user-select:none;">
   <b style="display:inline-flex; align-items:flex-end; gap:0.06em; font-weight:900; font-size:clamp(1.75rem, 6vw, 3.5rem); color:#233991;">
     <!-- Custom bent F -->
     <span style="display:inline-flex; align-items:flex-end; height:0.86em; flex-shrink:0;" aria-label="F">
