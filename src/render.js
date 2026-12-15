@@ -163,7 +163,6 @@ function brand(s, cls = '') {
     <span style="display:inline-block; line-height:0.86; color:#21429e;">I</span>
     <span style="display:inline-block; line-height:0.86; color:#243891;">T</span>
     <span style="display:inline-block; line-height:0.86; color:#273287;">H</span>
-    <span style="display:inline-block; font-size:0.45em; font-weight:700; opacity:0.65; margin-left:0.3em; align-self:center;">${e(s.wordTop)}</span>
   </b>
 
   <span style="display:block; width:100%; height:clamp(1.5px, 0.35vw, 2.5px); background:#4a4f59; margin:clamp(3px, 0.7vw, 6px) 0;"></span>
@@ -172,7 +171,6 @@ function brand(s, cls = '') {
     <span style="display:inline-block; background:#f8c41c; color:#24388d; font-style:italic; font-weight:900; letter-spacing:0.06em; font-size:clamp(1rem, 3.6vw, 2.1rem); padding:clamp(0.18em, 0.5vw, 0.28em) clamp(0.65em, 2vw, 1.2em) clamp(0.18em, 0.5vw, 0.28em) clamp(0.45em, 1.4vw, 0.85em); transform:skewX(-22deg); transform-origin:left center; box-shadow:0 1px 0 rgba(0,0,0,0.08);">
       <span style="display:inline-block; transform:skewX(22deg);">SCHOOL</span>
     </span>
-    <span style="font-size:clamp(0.75rem, 2.2vw, 1.1rem); font-weight:600; color:#24388d; opacity:0.75;">${e(s.wordBottom)}</span>
   </span>
 </span></a>`;
 }
