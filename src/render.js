@@ -142,7 +142,39 @@ function slogan(t) {
   return m ? `<span>${e(m[1])}</span> <em>${e(m[2])}</em>` : `<span>${e(t)}</span>`;
 }
 function brand(s, cls = '') {
-  return `<a class="brand ${cls}" href="/" aria-label="${e(s.schoolName)} — home"><img src="${logo(s)}" alt="" width="48" height="60"><span class="wm"><b>${e(s.wordTop)}</b><span>${e(s.wordBottom)}</span></span></a>`;
+  return `<a class="brand ${cls}" href="/" aria-label="${e(s.schoolName)} — home"><img src="${logo(s)}" alt="" width="48" height="60"><span class="wm" style="display:inline-flex; flex-direction:column; align-items:flex-start; width:fit-content; max-width:100%; font-family:'Trebuchet MS','Arial Black',sans-serif; line-height:1; user-select:none;">
+  <b style="display:inline-flex; align-items:flex-end; gap:0.06em; font-weight:900; font-size:clamp(1.75rem, 6vw, 3.5rem); color:#233991;">
+    <!-- Custom bent F -->
+    <span style="display:inline-flex; align-items:flex-end; height:0.86em; flex-shrink:0;" aria-label="F">
+      <svg viewBox="0 0 88 94" style="height:100%; width:auto; display:block; overflow:visible;">
+        <path d="M12 88 L22 36 C25 18 39 8 60 8 L82 8 C82 18 74 23 63 23 L56 23 C44 23 39 28 37 38 L28 88 C26 92 14 92 12 88 Z" fill="#1b8ad8"/>
+        <rect x="33" y="42" width="42" height="15" rx="7.5" transform="skewX(-11)" fill="#1b8ad8"/>
+      </svg>
+    </span>
+
+    <!-- Custom rounded loop A (matching the logo's stylized A/q bowl & straight right stem) -->
+    <span style="display:inline-flex; align-items:flex-end; height:0.86em; flex-shrink:0;" aria-label="A">
+      <svg viewBox="0 0 86 94" style="height:100%; width:auto; display:block; overflow:visible;">
+        <path fill-rule="evenodd" d="M47 16 C23 16 8 33 8 54 C8 75 23 90 45 90 C54 90 62 87 68 82 L68 89 L83 89 L83 18 L68 18 L68 25 C62 19 55 16 47 16 Z M46 31 C59 31 68 41 68 53 C68 65 59 75 46 75 C33 75 24 65 24 53 C24 41 33 31 46 31 Z" fill="#1e4ba8"/>
+      </svg>
+    </span>
+
+    <!-- Remaining letters with consistent spacing -->
+    <span style="display:inline-block; line-height:0.86; color:#21429e;">I</span>
+    <span style="display:inline-block; line-height:0.86; color:#243891;">T</span>
+    <span style="display:inline-block; line-height:0.86; color:#273287;">H</span>
+    <span style="display:inline-block; font-size:0.45em; font-weight:700; opacity:0.65; margin-left:0.3em; align-self:center;">${e(s.wordTop)}</span>
+  </b>
+
+  <span style="display:block; width:100%; height:clamp(1.5px, 0.35vw, 2.5px); background:#4a4f59; margin:clamp(3px, 0.7vw, 6px) 0;"></span>
+
+  <span style="display:inline-flex; align-items:center; gap:0.5em; width:100%;">
+    <span style="display:inline-block; background:#f8c41c; color:#24388d; font-style:italic; font-weight:900; letter-spacing:0.06em; font-size:clamp(1rem, 3.6vw, 2.1rem); padding:clamp(0.18em, 0.5vw, 0.28em) clamp(0.65em, 2vw, 1.2em) clamp(0.18em, 0.5vw, 0.28em) clamp(0.45em, 1.4vw, 0.85em); transform:skewX(-22deg); transform-origin:left center; box-shadow:0 1px 0 rgba(0,0,0,0.08);">
+      <span style="display:inline-block; transform:skewX(22deg);">SCHOOL</span>
+    </span>
+    <span style="font-size:clamp(0.75rem, 2.2vw, 1.1rem); font-weight:600; color:#24388d; opacity:0.75;">${e(s.wordBottom)}</span>
+  </span>
+</span></a>`;
 }
 
 function head(c, title, active, desc) {
