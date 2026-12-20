@@ -142,7 +142,37 @@ function slogan(t) {
   return m ? `<span>${e(m[1])}</span> <em>${e(m[2])}</em>` : `<span>${e(t)}</span>`;
 }
 function brand(s, cls = '') {
-  return `<a class="brand ${cls}" href="/" aria-label="${e(s.schoolName)} — home"><img src="${logo(s)}" alt="" width="48" height="60"><span class="wm"><b>${e(s.wordTop)}</b><span>${e(s.wordBottom)}</span></span></a>`;
+  return `<a class="brand ${cls}" href="/" aria-label="${e(s.schoolName)} — home"><img src="${logo(s)}" alt="" width="48" height="60"><span style="display:inline-flex; flex-direction:column; align-items:flex-start; width:fit-content; max-width:100%; font-family:'Trebuchet MS','Arial Black',sans-serif; line-height:1; user-select:none; box-sizing:border-box;">
+  <b style="display:inline-flex; align-items:flex-end; gap:0.05em; font-weight:900; font-size:clamp(1.25rem, 4vw, 2.25rem); color:#233991; line-height:1;">
+    <!-- Custom bent F -->
+    <span style="display:inline-flex; align-items:flex-end; height:0.84em; flex-shrink:0;" aria-label="F">
+      <svg viewBox="0 0 88 94" style="height:100%; width:auto; display:block;">
+        <path d="M12 88 L22 36 C25 18 39 8 60 8 L82 8 C82 18 74 23 63 23 L56 23 C44 23 39 28 37 38 L28 88 C26 92 14 92 12 88 Z" fill="#1b8ad8"/>
+        <rect x="33" y="42" width="42" height="15" rx="7.5" transform="skewX(-11)" fill="#1b8ad8"/>
+      </svg>
+    </span>
+
+    <!-- Custom rounded loop A -->
+    <span style="display:inline-flex; align-items:flex-end; height:0.84em; flex-shrink:0;" aria-label="A">
+      <svg viewBox="0 0 86 94" style="height:100%; width:auto; display:block;">
+        <path fill-rule="evenodd" d="M47 16 C23 16 8 33 8 54 C8 75 23 90 45 90 C54 90 62 87 68 82 L68 89 L83 89 L83 18 L68 18 L68 25 C62 19 55 16 47 16 Z M46 31 C59 31 68 41 68 53 C68 65 59 75 46 75 C33 75 24 65 24 53 C24 41 33 31 46 31 Z" fill="#1e4ba8"/>
+      </svg>
+    </span>
+
+    <!-- Remaining letters -->
+    <span style="display:inline-block; line-height:0.84; color:#21429e;">I</span>
+    <span style="display:inline-block; line-height:0.84; color:#243891;">T</span>
+    <span style="display:inline-block; line-height:0.84; color:#273287;">H</span>
+  </b>
+
+  <span style="display:block; width:100%; height:1.5px; background:#4a4f59; margin:3px 0;"></span>
+
+  <span style="display:inline-flex; align-items:center; width:100%; padding-left:0.15em; box-sizing:border-box;">
+    <span style="display:inline-block; background:#f8c41c; color:#24388d; font-style:italic; font-weight:900; letter-spacing:0.05em; font-size:clamp(0.7rem, 2.2vw, 1.25rem); padding:0.16em 0.7em 0.16em 0.55em; transform:skewX(-18deg); transform-origin:bottom left; box-shadow:0 1px 0 rgba(0,0,0,0.08); line-height:1;">
+      <span style="display:inline-block; transform:skewX(18deg);">SCHOOL</span>
+    </span>
+  </span>
+</span></a>`;
 }
 
 function head(c, title, active, desc) {
