@@ -420,7 +420,7 @@ a.dev:hover{color:var(--gold2)}
 
 /* ===== Final crest + slogan ===== */
 .brand img{width:48px;height:60px;object-fit:contain;filter:drop-shadow(0 3px 6px rgba(10,20,90,.25))}
-.brand img.brand-wordmark{width:auto;height:56px;max-width:none;filter:none}
+.brand img.brand-wordmark{width:auto;height:68px;max-width:none;filter:none}
 .crest img{width:64px;height:80px;object-fit:contain}
 .crest{flex-wrap:wrap}
 .crest-slogan{flex-basis:100%;font:600 15px Poppins,sans-serif;letter-spacing:.4px;color:#fff;margin-top:2px}
